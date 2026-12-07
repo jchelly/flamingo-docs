@@ -10,6 +10,7 @@ links to the data for each one.
    naming
    layout
    hydro
+   colours
    dmo
    initial_conditions
 
